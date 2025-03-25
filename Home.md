@@ -1,11 +1,7 @@
-# Welcome to the K10s Wiki
+# About K10s
 
-K10s is an open-source tool designed to simplify the visualization and management of Kubernetes clusters. Whether you're dealing with superclusters or individual pods, K10s provides a clear, hierarchical view and real-time insights into your Kubernetes ecosystem.
+K10s is not just another Kubernetes management platform; it’s the outcome of a university project initiated at Karel de Grote University of Applied Sciences in Antwerp, Belgium. Originally conceived as a tool to visually represent Kubernetes clusters, K10s quickly evolved into a powerful open-source solution that goes beyond basic cluster management.
 
-Here’s what you’ll find in this wiki:
-- [About K10s](About-K10s): Learn about the project’s purpose and history.
-- [Installation](Installation): Get started with K10s on Kubernetes or Docker.
-- [Usage](Usage): Discover how to navigate and manage your clusters.
-- [Contributing](Contributing): Join our community and help improve K10s!
+This platform offers a hierarchical view of Kubernetes ecosystems, including superclusters, pools, nodes, and pods. With K10s, users can better understand the performance, interconnections, and management of their Kubernetes resources, all in one place. Beyond its functionality, K10s reflects the innovation and collaborative spirit of Karel de Grote University, where it all began.
 
-If you find K10s helpful, please consider giving us a ⭐ on [GitHub](https://github.com/EliasDeHondt/K10s)!
+On this site, you'll not only find detailed information about the software, but also the journey behind K10s, including presentations made to pitch the idea to professors, promo videos, quotes, photos, examples, and much more.
